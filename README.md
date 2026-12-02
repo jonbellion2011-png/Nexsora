@@ -1,2 +1,1 @@
-# Nexsora
-Nexsora ai businesses description 
+# NEXSORA
